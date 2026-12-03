@@ -1,0 +1,7 @@
+c = 50
+d = 60
+print("Before Change: ",c,d)
+
+c , d = d , c
+
+print("After Change: ",c,d)

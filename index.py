@@ -1,21 +1,17 @@
-#list 
-li = ["Abid","Nabid","Tayeba"]
-print(li)
+a=4
+b=5
+sum = a+b
+sub = a-b
+multi = a*b
+division = 1/b
 
-list1 = [1,23,56,86,85]
-print(type(list1))
-print(list1)
+print("The Sum is: ",sum)
+print("The Substraction is: ",sub)
+print("The multiplication is: ",multi)
+print("The Division is: ",division)
 
-#range
-'''run = range(6)
-print(run)
-for i in run:
- print(i)
-'''
-
- #touple
-touple = ("Nabid","Abid","Tayeba")
-print(type(touple))
-
-touple12 = (1,22,558,45,8,55,555)
-print(touple12)
+#floor division
+x=15
+y=2
+floorDivision = x // y
+print("The floor Division is: ",floorDivision)

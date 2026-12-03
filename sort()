@@ -1,0 +1,20 @@
+#sort() Ascending
+
+li = [11,2,23,4,55,101,100,99,120]
+
+li.sort()
+print(li)
+
+List = ["Bangla","English","Japanese","Hindi"]
+List.sort()
+print(List)
+
+#sort() Descending
+
+nabid = [20,3,45,6,2,100,45,6,43,0,11,111,200,10,]
+nabid.sort(reverse = True)
+print(nabid)
+
+List2 = ["Bangla","English","Japanese","Hindi"]
+List2.sort(reverse = True)
+print(List2)

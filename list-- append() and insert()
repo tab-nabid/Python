@@ -1,0 +1,17 @@
+List = [1, 2, 3]
+print(type(List))
+
+print(List[2])
+
+#append() method
+List.append(159)
+print(List)
+
+li = ["Nabid","Nashit", "Nashit"]
+li.append("Jonson")
+print(li)
+
+#insert() method
+nabid = ["Olise","Mbappe","Neymar"]
+nabid.insert(0,"Messi")
+print(nabid)

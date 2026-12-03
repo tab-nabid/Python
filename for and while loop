@@ -1,0 +1,19 @@
+#for loop
+list = ["Nabid","Abid","Tayeba","Dilruba","Ambia"]
+for family in list:
+    print(family)
+
+
+for i in range(3,10):
+
+    if i == 6:
+        break
+    print(i)    
+#while loop
+
+i=1
+while i<=6:
+    if i == 4:
+        break
+    print(i)
+    i+=1

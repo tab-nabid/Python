@@ -1,0 +1,14 @@
+#tuple
+mytuple = ("Banana","Orange","Cherry",12,34,True)
+print(type(mytuple))
+
+#access tuple
+
+print(mytuple[2])
+
+#negative indexing
+print(mytuple[-3])
+
+#range of index
+
+print(mytuple[1:7])

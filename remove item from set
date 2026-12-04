@@ -1,0 +1,23 @@
+setNabid = {"Apple","Banana","Orange","Cherry","Kiwi","Date","Banana","Date"}#
+
+#remove set items
+setNabid.remove("Date")
+print(setNabid)
+
+
+setNabid2 = {"Apple","Banana","Orange","Cherry",1,12,3,4,4,"Kiwi","Date","Banana","Date"}
+#discard() method
+
+setNabid2.discard(12)
+print(setNabid2)
+
+#pop()
+nabid ={12,23,45,64}
+nabid.pop()
+print(nabid)
+
+nabid12 ={12,23,45,64}
+
+#clear()
+nabid12.clear()
+print(nabid12)

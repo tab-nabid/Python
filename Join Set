@@ -1,0 +1,24 @@
+#Join set
+
+set1 = {1,2,3,4,5}
+set2 = {6,7,8,9,10}
+set3 = set1.union(set2)
+print(set3)
+
+#join multiple set
+
+set4 = {12,13,14,15}
+set5 = {16,17,18,19}
+set6 = {20,21,22,23,24,25}
+set7 = {26,27,28,29,30}
+set8 = {31,32,33,34,35}
+
+set9 = set4.union(set5,set6,set7,set8)
+print(set9)
+
+#join a set and a tuple
+
+mySet = {"Nabid","Dhala",12}
+myTuple = (12,23,45,67)
+z = mySet.union(myTuple)
+print(z)

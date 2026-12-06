@@ -1,0 +1,47 @@
+#Dictionary
+
+studentInfo = {
+"nabid" :{
+    "name" : "Nabid",
+    "Age" : 25,
+    "District" : "Mymensingh"
+},
+
+"abid" :{
+    "name" : "Olise",
+    "Age" : 24,
+    "District" : "Bangladesh"
+},
+
+"barcola" :{
+    "name" : "Barcola",
+    "Age" : 22,
+    "District" : "France"
+},
+
+"malen" :{
+    "name" : "Malen",
+    "Age" : 28,
+    "District" : "Netherlands"
+
+},
+
+"marif" :{
+    "name" : "Kane",
+    "Age" : 33,
+    "District" : "England"
+
+},
+"Year" : 2026
+
+}
+
+#get()
+x = studentInfo.get("marif")
+print(x)
+#keys()
+y = studentInfo.keys()
+print(y)
+#values()
+z = studentInfo.values()
+print(z)

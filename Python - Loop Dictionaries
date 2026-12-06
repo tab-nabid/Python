@@ -1,0 +1,35 @@
+playersInfo = {
+
+"nabid" : {
+    "Name" : "Nabid Zaman",
+    "Location" : "Mymensingh",
+    "Country" : "Bangladesh"
+},
+
+"barcole" : {
+    "Name" : "Bradley Barcola",
+    "Location" : "Villeurbanne",
+    "Country" : "France"
+},
+"olise" : {
+    "Name" : "Michael Olise",
+    "Location" : "Paris",
+    "Country" : "France"
+}
+}
+'''
+just show keys not values
+for x in playersInfo:
+    print(x)
+
+#show only values not key
+for a in playersInfo.values():
+    print(a)
+
+#show keys by using keys()
+for y in playersInfo.keys():
+    print(y)
+
+#show keys + values using items()
+for nabid in playersInfo.items():
+    print(nabid)  '''

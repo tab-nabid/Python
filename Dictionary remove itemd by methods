@@ -1,0 +1,55 @@
+#Dictionary
+
+studentInfo = {
+"nabid" :{
+    "name" : "Nabid",
+    "Age" : 25,
+    "District" : "Mymensingh"
+},
+
+"abid" :{
+    "name" : "Olise",
+    "Age" : 24,
+    "District" : "Bangladesh"
+},
+
+"barcola" :{
+    "name" : "Barcola",
+    "Age" : 22,
+    "District" : "France"
+},
+
+"malen" :{
+    "name" : "Malen",
+    "Age" : 28,
+    "District" : "Netherlands"
+
+},
+
+"marif" :{
+    "name" : "Kane",
+    "Age" : 33,
+    "District" : "England"
+
+},
+"Year" : 2026
+
+}
+
+#pop()
+studentInfo.pop("malen")
+print(studentInfo)
+
+studentInfo.pop("Year")
+print(studentInfo)
+
+#popitem()
+studentInfo.popitem()
+studentInfo.popitem()
+studentInfo.popitem()
+studentInfo.popitem()
+print(studentInfo)
+
+#clear()
+studentInfo.clear()
+print(studentInfo)

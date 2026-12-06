@@ -1,0 +1,32 @@
+
+
+playersInfo = {
+
+"nabid" : {
+    "Name" : "Nabid Zaman",
+    "Location" : "Mymensingh",
+    "Country" : "Bangladesh"
+},
+
+"barcole" : {
+    "Name" : "Bradley Barcola",
+    "Location" : "Villeurbanne",
+    "Country" : "France"
+},
+"olise" : {
+    "Name" : "Michael Olise",
+    "Location" : "Paris",
+    "Country" : "France"
+}
+}
+
+
+print(playersInfo)
+
+#copy()
+clubPlayers = playersInfo.copy()
+print(clubPlayers)
+
+#dict()
+xsd = dict(playersInfo)
+print(xsd)

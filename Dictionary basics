@@ -1,0 +1,39 @@
+#Dictionary
+
+studentInfo = {
+"nabid" :{
+    "name" : "Nabid",
+    "Age" : 25,
+    "District" : "Mymensingh"
+},
+
+"abid" :{
+    "name" : "Olise",
+    "Age" : 24,
+    "District" : "Bangladesh"
+},
+
+"barcola" :{
+    "name" : "Barcola",
+    "Age" : 22,
+    "District" : "France"
+},
+
+"malen" :{
+    "name" : "Malen",
+    "Age" : 28,
+    "District" : "Netherlands"
+
+},
+
+"marif" :{
+    "name" : "Olise",
+    "Age" : 24,
+    "District" : "Bangladesh"
+
+},
+"Year" : 2026
+
+}
+print(studentInfo["abid"]['Age'])
+print(studentInfo["Year"])

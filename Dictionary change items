@@ -1,0 +1,49 @@
+#Dictionary
+
+studentInfo = {
+"nabid" :{
+    "name" : "Nabid",
+    "Age" : 25,
+    "District" : "Mymensingh"
+},
+
+"abid" :{
+    "name" : "Olise",
+    "Age" : 24,
+    "District" : "Bangladesh"
+},
+
+"barcola" :{
+    "name" : "Barcola",
+    "Age" : 22,
+    "District" : "France"
+},
+
+"malen" :{
+    "name" : "Malen",
+    "Age" : 28,
+    "District" : "Netherlands"
+
+},
+
+"marif" :{
+    "name" : "Kane",
+    "Age" : 33,
+    "District" : "England"
+
+},
+"Year" : 2026
+
+}
+
+#change the value of a specific item by referring to its key name:
+studentInfo["Year"] = 2022
+print(studentInfo["Year"])
+
+studentInfo["nabid"] = "Barcola first club is Eibar"
+print(studentInfo["nabid"])
+
+#change by update()
+
+studentInfo.update({"marif" : "ksmfasd;fmjsdfsd"})
+print(studentInfo["marif"])

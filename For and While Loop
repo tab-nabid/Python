@@ -1,0 +1,24 @@
+# for loop / while loop
+
+# 1-5 numbers print koro
+'''
+for i in range(1,6):
+    print(i)
+
+List = ["Olise","Barcola","Dembele","Bellingham"]
+for name in List:
+    print(name)    
+
+'''
+players = ["Olise","Barcola","Ronaldo","Upamecano","Camavinga"]
+for n in players:
+    if n == "Ronaldo":
+        break
+    print(n)
+
+# while loop
+hablu = 0
+while hablu < 10:
+    print("Hablu")
+
+    hablu +=1
